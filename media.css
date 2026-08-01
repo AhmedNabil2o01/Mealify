@@ -1,0 +1,36 @@
+@media screen and (max-width:992px) and (min-width:768px){
+    ul{
+        width: 33%;
+    }
+    
+}
+@media screen and (max-width:767px) and (min-width:501px){
+    ul{
+        width: 50%;
+    }
+    
+}
+@media screen and (max-width:500px){
+    ul{
+        width: 100%;
+    }
+    
+}
+@media screen and (max-width:992px) and (min-width:768px){
+    .item1{
+        width: 33%;
+    }
+    
+}
+@media screen and (max-width:767px) and (min-width:501px){
+    .item1{
+        width: 50%;
+    }
+    
+}
+@media screen and (max-width:500px){
+    .item1{
+        width: 100%;
+    }
+    
+}
