@@ -2,3 +2,7 @@
 Thumbs.db
 *.rar
 *.pdf
+
+# Legacy stylesheet files retained locally for reference
+styl.css
+media.css
